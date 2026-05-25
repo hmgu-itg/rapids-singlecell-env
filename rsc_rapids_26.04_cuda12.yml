@@ -1,0 +1,20 @@
+name: rapids_singlecell
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - jupyterlab
+  - anndata>=0.10
+  - scanpy>=1.10
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - leidenalg
+  - python-igraph
+  - harmonypy
+  - pip
+  - pip:
+    - scikit-misc
